@@ -1,0 +1,26 @@
+{
+  "caseId": "case_04_hook",
+  "title": "Hook: La última llamada",
+  "difficulty": 4,
+  "characters": [
+    { "id": "ana", "name": "Ana" },
+    { "id": "bruno", "name": "Bruno" },
+    { "id": "clara", "name": "Clara" },
+    { "id": "diego", "name": "Diego" },
+    { "id": "elena", "name": "Elena" },
+    { "id": "felix", "name": "Felix" },
+    { "id": "gina", "name": "Gina" }
+  ],
+  "victimId": "gina",
+  "rooms": [
+    { "id": "salon", "name": "Salón" },
+    { "id": "cocina", "name": "Cocina" },
+    { "id": "estudio", "name": "Estudio" },
+    { "id": "pasillo", "name": "Pasillo" },
+    { "id": "dormitorio", "name": "Dormitorio" },
+    { "id": "bano", "name": "Baño" }
+  ],
+  "corpseRoomId": "estudio",
+  "grid": { "rows": 7, "cols": 7, "cells": {} },
+  "clues": []
+}

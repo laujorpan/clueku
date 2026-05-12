@@ -1,0 +1,22 @@
+{
+  "caseId": "case_02_confirmacion",
+  "title": "Confirmación: Huellas en la cocina",
+  "difficulty": 2,
+  "characters": [
+    { "id": "ana", "name": "Ana" },
+    { "id": "bruno", "name": "Bruno" },
+    { "id": "clara", "name": "Clara" },
+    { "id": "diego", "name": "Diego" },
+    { "id": "elena", "name": "Elena" }
+  ],
+  "victimId": "elena",
+  "rooms": [
+    { "id": "salon", "name": "Salón" },
+    { "id": "cocina", "name": "Cocina" },
+    { "id": "estudio", "name": "Estudio" },
+    { "id": "pasillo", "name": "Pasillo" }
+  ],
+  "corpseRoomId": "cocina",
+  "grid": { "rows": 5, "cols": 5, "cells": {} },
+  "clues": []
+}
