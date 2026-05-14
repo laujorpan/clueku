@@ -1,0 +1,51 @@
+{
+  "caseId": "case_01_tutorial",
+  "title": "Tutorial: La lámpara rota",
+  "difficulty": 1,
+  "characters": [
+    { "id": "ana", "name": "Ana" },
+    { "id": "bruno", "name": "Bruno" },
+    { "id": "clara", "name": "Clara" },
+    { "id": "diego", "name": "Diego" }
+  ],
+  "victimId": "clara",
+  "rooms": [
+    { "id": "salon", "name": "Salón" },
+    { "id": "cocina", "name": "Cocina" },
+    { "id": "estudio", "name": "Estudio" }
+  ],
+  "corpseRoomId": "estudio",
+  "grid": {
+    "rows": 4,
+    "cols": 4,
+    "cells": {
+      "0,0": { "r": 0, "c": 0, "walkable": true, "roomId": "salon", "tags": ["near_window"] },
+      "0,2": { "r": 0, "c": 2, "walkable": true, "roomId": "cocina", "tags": ["near_door"] },
+      "1,1": { "r": 1, "c": 1, "walkable": true, "roomId": "estudio", "tags": ["near_desk"] },
+      "2,3": { "r": 2, "c": 3, "walkable": true, "roomId": "estudio", "tags": ["near_window"] }
+    }
+  },
+  "clues": [
+    {
+      "id": "k1",
+      "type": "character_on_tag",
+      "characterId": "clara",
+      "tag": "near_desk",
+      "text": "El cadáver estaba junto al escritorio."
+    },
+    {
+      "id": "k2",
+      "type": "character_in_room",
+      "characterId": "ana",
+      "roomId": "salon",
+      "text": "Ana estaba en el salón."
+    },
+    {
+      "id": "k3",
+      "type": "character_not_on_tag",
+      "characterId": "bruno",
+      "tag": "near_window",
+      "text": "Bruno evitó las ventanas."
+    }
+  ]
+}

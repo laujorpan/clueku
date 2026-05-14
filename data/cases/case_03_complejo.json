@@ -1,0 +1,24 @@
+{
+  "caseId": "case_03_complejo",
+  "title": "Complejo: Silencio en el pasillo",
+  "difficulty": 3,
+  "characters": [
+    { "id": "ana", "name": "Ana" },
+    { "id": "bruno", "name": "Bruno" },
+    { "id": "clara", "name": "Clara" },
+    { "id": "diego", "name": "Diego" },
+    { "id": "elena", "name": "Elena" },
+    { "id": "felix", "name": "Felix" }
+  ],
+  "victimId": "diego",
+  "rooms": [
+    { "id": "salon", "name": "Salón" },
+    { "id": "cocina", "name": "Cocina" },
+    { "id": "estudio", "name": "Estudio" },
+    { "id": "pasillo", "name": "Pasillo" },
+    { "id": "dormitorio", "name": "Dormitorio" }
+  ],
+  "corpseRoomId": "pasillo",
+  "grid": { "rows": 6, "cols": 6, "cells": {} },
+  "clues": []
+}
